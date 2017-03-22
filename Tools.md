@@ -15,4 +15,7 @@ Slack is a chat tool used to make communication within the team easier. By integ
 ##Namecheap
 Namecheap served as a host for our web page and allowed us to obtain our .me domain for free.
 
+## Code
+Our site was developed using HTML (HyperText Markup Language), CSS, and Javascript. HTML and CSS both work in the front end, since they allow a page's information to have structure and style. Meanwhile HTML provides the basic structure, CSS serves as a tool for giving format and style. Javascript is a language implemented mainly in the back end, since it gives a site functionality and provides interaction to the user.
+
 
