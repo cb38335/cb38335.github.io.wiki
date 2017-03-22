@@ -1,1 +1,2 @@
 # Hosting
+## Github Pages
