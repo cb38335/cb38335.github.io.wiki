@@ -12,7 +12,7 @@ Branching, merging, pushing, and providing a place to write this Wiki are some o
 
 [Slack](https://slack.com/is) is a chat tool used to make communication within the team easier. By integrating GitHub as one of the channels, it was easy to keep track and be aware of changes made to the repository. Slack also served as a way to promote constant collaboration with each team member.
 
-##Namecheap
+## Namecheap
 [Namecheap](https://www.namecheap.com/) served as a host for our web page and allowed us to obtain our .me domain for free.
 
 ## Code
