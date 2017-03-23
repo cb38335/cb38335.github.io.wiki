@@ -1,6 +1,6 @@
 # Use Cases
 
-Some of the use cases for this webpage include finding cartoons that a specific person created, or finding cartoons from a specific country. 
+Some of the use cases for this webpage include finding cartoons that a specific animator created, or finding cartoons from a specific country. 
 
 For example, say that a user is a fan of Matt Groening’s cartoon The Simpsons. If the user wanted to look through a list of more of the cartoons created by Matt Groening, then he or she can click on ‘Animators’ on the navigation bar. This would bring up the Animators main page. On this page, the user would look for Matt Groening on the displayed table. If the user clicks on Matt Groening’s name, then he or she is redirected to a page that features solely Matt Groening’s work. From here, the user can find other cartoons created by Matt Groening that he or she may like.
 
