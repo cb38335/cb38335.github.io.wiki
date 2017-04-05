@@ -7,6 +7,8 @@ In order to create our site, which is dedicated to easing the diffusion of carto
 ## Github
 Branching, merging, pushing, and providing a place to write this Wiki are some of the features [Github](https://github.com/about) provided us with. The main implementation for Github is to act as a repository hosting service for Git, while simultaneously providing its own collaboration features in the form of a graphical interface.
 
+![Github logo](https://pbs.twimg.com/profile_images/616309728688238592/pBeeJQDQ.png)
+
 ## Git
 [Git](https://git-scm.com/) is a primary tool used in software development for its ability for tracking and coordinating changes between files of multiple people. Git was an essential tool in maintaining version control within the team.
 
