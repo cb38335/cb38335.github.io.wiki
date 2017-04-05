@@ -15,3 +15,4 @@ The last tab, About, leads to a page that includes a short biography and picture
 The following is a basic flow chart of our website:
 
 ![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/webflow.png)
+[flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/webflow.png)
