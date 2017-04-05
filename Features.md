@@ -12,4 +12,4 @@ All of our specific pages about the cartoons, creators, and their country of ori
 
 The last tab, About, leads to a page that includes a short biography and picture of each group member, and the statistics for this project. 
 
-![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/Web%20Flow.pdf)
+![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/webflow.png)
