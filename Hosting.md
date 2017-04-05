@@ -8,5 +8,5 @@ We created a branch called gh-pages. This is a special branch which publishes th
 We created the HTML file named index. The name is important because the GitHub Pages sets index.html as a main page of the website.
 ### Step 3: Create the file called CNAME in order to apply a custom domain
 The CNAME file (note, there is no extension) is for applying a custom domain. We obtained a custom domain from [Namecheap](https://www.namecheap.com/). Then, we wrote the custom domain in the CNAME file. Our website became accessible through the custom domain.
-### Problem we had
+### Problem We Had
 We had a problem in Step 3. When we committed the CNAME file, GitHub Pages returned a warning that our custom domain could not be applied, because the domain was already taken by another repository. We suspect this happened because Namecheap automatically created a new repository with the CNAME file. Fortunately, we were able to find the new repository because the website showed the GitHub account. This problem was solved by removing the CNAME file in the new repository.
