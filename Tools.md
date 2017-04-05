@@ -1,4 +1,4 @@
-# Tools
+# Tools ![Tools](http://www.myisco.com/images/catalog%20tools%20image.jpg)
 
 In order to create our site, which is dedicated to easing the diffusion of cartoon information, we used the following tools.
 
