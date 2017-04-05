@@ -15,7 +15,7 @@ Branching, merging, pushing, and providing a place to write this Wiki are some o
 ## Namecheap
 [Namecheap](https://www.namecheap.com/) served as a host for our web page and allowed us to obtain our .me domain for free.
 
-##Bootstrap
+## Bootstrap
 [Bootstrap](http://www.getbootstrap.com/) was used to provide the framework for some of our webpages. By using its front-end features as a basis, the development became more efficient, pages became responsive, and there was more time to add more features overall.
 
 ## Code
