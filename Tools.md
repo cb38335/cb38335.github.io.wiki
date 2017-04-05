@@ -15,6 +15,9 @@ Branching, merging, pushing, and providing a place to write this Wiki are some o
 ## Namecheap
 [Namecheap](https://www.namecheap.com/) served as a host for our web page and allowed us to obtain our .me domain for free.
 
+##Bootstrap
+[Bootstrap](http://www.getbootstrap.com/) was used to provide the framework for some of our webpages. By using its front-end features as a basis, the development became more efficient, pages became responsive, and there was more time to add more features overall.
+
 ## Code
 Our site was developed using HTML (HyperText Markup Language), CSS, and Javascript. HTML and CSS both work in the front end, since they allow a page's information to have structure and style. Meanwhile HTML provides the basic structure, CSS serves as a tool for giving format and style. Javascript is a language implemented mainly in the back end, since it gives a site functionality and provides interaction to the user.
 
