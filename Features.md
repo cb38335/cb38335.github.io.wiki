@@ -11,3 +11,5 @@ Now, if the Country of Origin tab is clicked, a main page featuring a table of c
 All of our specific pages about the cartoons, creators, and their country of origin include hyperlinks to other specific pages associated with that item. For example, on the Masha and The Bear cartoon page, there is a hyperlink leading to its country of origin, Russia. If a user clicks on the Russia hyperlink, the page will include a link to the Masha and The Bear cartoon page.
 
 The last tab, About, leads to a page that includes a short biography and picture of each group member, and the statistics for this project. 
+
+![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/Web%20Flow.pdf)
