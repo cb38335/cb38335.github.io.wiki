@@ -19,7 +19,7 @@ The CNAME file (note, there is no extension) is for applying a custom domain. We
 ## Phase III – Digital Ocean and Namecheap
  
 ### Step 1: Create Digital Ocean Droplet
-First, we created an account on https://www.digitalocean.com. Since Digital Ocean isn’t a free service, we used a $50.00 credit from one of our educational GitHub accounts to start up our group’s account. After creating our account, we created a Droplet for our website. We chose the following attributes:
+First, we created an account on https://www.digitalocean.com. Since Digital Ocean doesn't offer a free service, we used a $50.00 credit from one of our educational GitHub accounts to start up our group’s Digital Ocean account. After creating our Digital Ocean account, we created a Droplet for our website. We chose the following attributes:
 
 Image: Ubuntu 16.04.2 x64 (default) 
 Size: $5/month 
@@ -33,7 +33,7 @@ Droplet Name: cs329e-cartoons
 Once we created our Droplet, we received an email that included our newly created IP Address.
 
 ### Step 2: Link Digital Ocean to Namecheap
-After we created our Droplet, we had to go back to https://www.namecheap.com to link our domain to Digital Ocean. On our Namecheap account, we clicked on our domain, cs329e-cartoons, and then added three custom domain name servers (DNS) to it: ns1.digitalocean.com, ns2.digitalocean.com, and ns3.digitalocean.com.  After adding the DNS, we went back to our Digital Ocean account, and we added cs329e-cartoons.me to our domain list under the Networking tab.
+After we created our Droplet, we had to go back to https://www.namecheap.com to link our domain to Digital Ocean. On our Namecheap account, we clicked on our domain, cs329e-cartoons, and then added three custom domain name servers (DNS) to it: ns1.digitalocean.com, ns2.digitalocean.com, and ns3.digitalocean.com.   After adding the new DNS, we went back to our Digital Ocean account, and we added cs329e-cartoons.me to our domain list under the Networking tab.
 
 ### Step 3: Access the website
 We are now able to access our website at the following: 
@@ -47,4 +47,4 @@ We are now able to access our website at the following:
 We had a problem in Step 3 for Phases I and II. When we committed the CNAME file, GitHub Pages returned a warning that our custom domain could not be applied, because the domain was already taken by another repository. We suspect this happened because Namecheap automatically created a new repository with the CNAME file. Fortunately, we were able to find the new repository, since the website showed the GitHub account. Removing the CNAME file from the auto created repository resolved this problem.
 
 ### Phase III
-During Step 3 of Phase III, we encountered a problem after we linked Digital Ocean and Namecheap. Initially, only the IP Address allowed us to access our website, and it only allowed it when we ran our python file from our local machines.
+During Step 3 of Phase III, we encountered a problem after we linked Digital Ocean and Namecheap. Initially, only the IP Address allowed us to access our website, and it only allowed access when we ran our python file from our local machines.
