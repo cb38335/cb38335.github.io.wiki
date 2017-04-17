@@ -27,4 +27,5 @@ Final estimates:
 ## Story 5
 Description:  
 Initial estimates:  
+Discussions:  
 Final estimates:  
