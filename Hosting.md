@@ -1,5 +1,5 @@
 # Hosting
-On this page, we will explain how our website was hosted for Phases I and II, and then how are website is currently hosted for Phase III.
+On this page, we will explain how our website was hosted for Phases I and II, and then how our website is currently hosted for Phase III.
 
 
 ## Phases I and II - Github Pages and Namecheap
