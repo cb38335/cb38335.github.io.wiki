@@ -39,7 +39,7 @@ After we created our Droplet, we had to go back to https://www.namecheap.com to 
 We are now able to access our website at the following: 
 1. www.cs329e-cartoons.me
 2. cs329e-cartoons.me 
-3. Our IP Address: http://127.0.0.1:5000/
+3. Our IP Address: http://138.197.24.180/
 
 ## Problems We Encountered
 
