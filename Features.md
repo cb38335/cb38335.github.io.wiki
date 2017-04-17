@@ -18,6 +18,6 @@ All of our specific pages about the cartoons, creators, and their country of ori
 ## About Page
 The last tab, About, leads to a page that includes a short biography and picture of each group member, and the statistics for this project. 
 
-The following is a basic flow chart of our website:
+## The following is a basic flow chart of our website:
 
-![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/webflow.png)
+![flowchart](https://github.com/cb38335/cb38335.github.io/blob/master/otherThanWebApp/webflow.png)
