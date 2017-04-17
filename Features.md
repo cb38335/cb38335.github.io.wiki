@@ -9,7 +9,7 @@ If a user clicks on the Creator tab, it will lead to the creator main page which
 ## Animators Main Page
 The next tab featured is Cartoon Name, which once clicked, takes the user to a main page with a table of the cartoons: The Simpsons, Miraculous: Tales of Ladybug and Cat Noir, and Fullmetal Alchemist. The user may click to sort the table based on the attributes of the table. Towards the bottom of this page, the user can click page 2 to look at the next three Cartoons which include: Arthur, Masha and the Bear, and The Amazing World of Gumball. The user may choose the also sort this table. A user may click the hyperlink to a cartoon of interest on either page which then leads to a page with more details about that specific cartoon. These pages feature a slideshow of pictures, a table of basic facts, and a YouTube clip.
 
-## Country of Origin Main Page
+## Countries of Origin Main Page
 Now, if the Country of Origin tab is clicked, a main page featuring a table of countries the cartoons originated in pops up. The user may click to sort the table based on the attributes of the table. Towards the bottom of this page, the user can click page 2 to look at the next three countries which include: Russia, Canada, and the United Kingdom. The user may choose to also sort this table. On this page, a user may click on a hyperlink for more details about a specific country. Details include a map of the country, its current population, its capital, the coordinates of the capital, and cartoons that originated in that country.
 
 ## Hyperlinks on Specific Pages
