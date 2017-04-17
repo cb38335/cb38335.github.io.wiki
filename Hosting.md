@@ -1,4 +1,4 @@
-#Hosting
+# Hosting
 On this page, we will explain how our website was hosted for Phases I and II, and then how are website is currently hosted for Phase III.
 
 
