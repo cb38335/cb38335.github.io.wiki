@@ -1,25 +1,25 @@
 # User Stories
 
 ## Story 1
-Description:  
+Description: Python functionality  
 Initial estimates:  
 Discussions:  
 Final estimates:  
 
 ## Story 2
-Description:  
+Description: Navigator Bar  
 Initial estimates:  
 Discussions:  
 Final estimates:  
 
 ## Story 3
-Description:  
+Description: Three Main Pages  
 Initial estimates:  
 Discussions:  
 Final estimates:  
 
 ## Story 4
-Description:  
+Description:   
 Initial estimates:  
 Discussions:  
 Final estimates:  
